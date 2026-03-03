@@ -1,0 +1,32 @@
+{
+  "name": "spatial-mcp",
+  "version": "0.1.0",
+  "description": "MCP Server for navigating and interacting with Spatial.io metaverse environments",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "spatial-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "spatial",
+    "metaverse",
+    "3d",
+    "virtual-world"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "puppeteer": "^23.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
